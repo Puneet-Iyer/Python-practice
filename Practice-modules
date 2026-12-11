@@ -25,33 +25,65 @@
     },
     {
       "cell_type": "code",
-      "execution_count": null,
-      "id": "cee9fe11",
-      "metadata": {
-        "id": "cee9fe11"
-      },
-      "outputs": [],
       "source": [
-        "!pip install -qq -U datasets > /dev/null 2>&1\n",
-        "import pandas as pd\n",
-        "from datasets import load_dataset\n",
-        "import matplotlib.pyplot as plt\n",
         "\n",
-        "dataset = load_dataset('lukebarousse/data_jobs')\n",
-        "df = dataset['train'].to_pandas()\n",
         "\n",
-        "df['job_posted_date'] = pd.to_datetime(df['job_posted_date'])"
+        "job_postings = [\n",
+        "    {'title': 'Data Scientist', 'location': 'New York'},\n",
+        "    {'title': 'Data Analyst', 'location': 'San Francisco'},\n",
+        "    {'title': 'Machine Learning Engineer', 'location': 'New York'}\n",
+        "]\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "l3egQ-cnUxm9"
+      },
+      "id": "l3egQ-cnUxm9",
+      "execution_count": 1,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        " from job_filter import filter_by_location\n",
+        "\n",
+        " filter_by_location(ob_postings[2])\n",
+        "\n",
+        ""
+      ],
+      "metadata": {
+        "id": "MpEbNy5BVdWF",
+        "outputId": "6a9bd614-fcb1-43fd-f0ba-0bf4ab5bb2e6",
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 248
+        }
+      },
+      "id": "MpEbNy5BVdWF",
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "NameError",
+          "evalue": "name 'ob_postings' is not defined",
+          "traceback": [
+            "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
+            "\u001b[0;31mNameError\u001b[0m                                 Traceback (most recent call last)",
+            "\u001b[0;32m/tmp/ipykernel_17356/3059384123.py\u001b[0m in \u001b[0;36m<cell line: 0>\u001b[0;34m()\u001b[0m\n\u001b[1;32m      1\u001b[0m \u001b[0;32mfrom\u001b[0m \u001b[0mjob_filter\u001b[0m \u001b[0;32mimport\u001b[0m \u001b[0mfilter_by_location\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      2\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0;32m----> 3\u001b[0;31m \u001b[0mfilter_by_location\u001b[0m\u001b[0;34m(\u001b[0m\u001b[0mob_postings\u001b[0m\u001b[0;34m[\u001b[0m\u001b[0;36m2\u001b[0m\u001b[0;34m]\u001b[0m\u001b[0;34m)\u001b[0m\u001b[0;34m\u001b[0m\u001b[0;34m\u001b[0m\u001b[0m\n\u001b[0m\u001b[1;32m      4\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n\u001b[1;32m      5\u001b[0m \u001b[0;34m\u001b[0m\u001b[0m\n",
+            "\u001b[0;31mNameError\u001b[0m: name 'ob_postings' is not defined"
+          ]
+        }
       ]
     },
     {
       "cell_type": "code",
-      "execution_count": null,
-      "id": "31e0af19",
+      "source": [],
       "metadata": {
-        "id": "31e0af19"
+        "id": "mMgk2gYWVzhN"
       },
-      "outputs": [],
-      "source": []
+      "id": "mMgk2gYWVzhN",
+      "execution_count": null,
+      "outputs": []
     }
   ],
   "metadata": {
